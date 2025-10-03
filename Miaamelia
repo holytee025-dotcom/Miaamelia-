@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>miaamelia — 1,000,000 followers</title>
+
+  <!-- Minimal Open Graph -->
+  <meta property="og:title" content="miaamelia — 1,000,000 followers" />
+  <meta property="og:description" content="A minimal, blank-profile-style page showing 1,000,000 followers" />
+  <meta property="og:image" content="" />
+  <meta name="robots" content="noindex">
+
+  <style>
+    :root{
+      --bg:#fafafa;
+      --card:#ffffff;
+      --muted:#7b7b86;
+      --accent:#0f1724;
+      --glass: rgba(255,255,255,0.6);
+      --radius:16px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+    }
+
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:var(--accent)}
+    body{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      background:linear-gradient(180deg,#ffffff,#f5f7fb);
+      padding:24px;
+    }
+
+    .card{
+      width:min(560px,96vw);
+      background:var(--card);
+      border-radius:var(--radius);
+      box-shadow:0 10px 30px rgba(16,24,40,.08);
+      padding:36px;
+      text-align:center;
+      border:1px solid rgba(15,23,36,0.04);
+    }
+
+    .avatar{
+      width:96px;height:96px;border-radius:50%;
+      display:inline-block;margin-bottom:16px;
+      background:linear-gradient(135deg,#eef0f6,#fbfbfe);
+      box-shadow:inset 0 -6px 14px rgba(0,0,0,0.04);
+      border:1px solid rgba(15,23,36,0.03);
+    }
+
+    .handle{font-weight:700;font-size:20px;margin:6px 0 4px}
+    .meta{color:var(--muted);font-size:14px;margin-bottom:14px}
+    .stats{
+      display:flex;gap:18px;justify-content:center;margin-bottom:18px;font-weight:600;
+      color:var(--accent);font-size:15px;
+    }
+    .stat small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+    .note{color:var(--muted);font-size:14px;margin-bottom:22px}
+    .ghost-grid{
+      border-radius:12px;padding:28px;background:linear-gradient(180deg,rgba(245,247,252,0.8),rgba(250,251,255,0.6));
+      color:var(--muted);font-size:14px;border:1px dashed rgba(15,23,36,0.04);
+    }
+
+    .footer{
+      margin-top:18px;font-size:12px;color:var(--muted);
+      display:flex;justify-content:center;gap:8px;align-items:center;
+    }
+    .disclaimer{
+      margin-top:10px;font-size:12px;color:#a1a1aa;
+    }
+
+    /* Accessibility focus */
+    a:focus{outline:3px solid rgba(14,165,233,0.18);outline-offset:4px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <main class="card" role="main" aria-labelledby="title">
+    <div class="avatar" aria-hidden="true"></div>
+
+    <div class="handle" id="title">miaamelia</div>
+    <div class="meta">@miaamelia — minimal profile</div>
+
+    <div class="stats" aria-hidden="true">
+      <div class="stat">
+        1,000,000<br/><small>Followers</small>
+      </div>
+      <div class="stat">
+        0<br/><small>Posts</small>
+      </div>
+      <div class="stat">
+        0<br/><small>Following</small>
+      </div>
+    </div>
+
+    <div class="note">This account appears blank — no posts or content.</div>
+
+    <div class="ghost-grid" aria-hidden="true">
+      <div style="opacity:.6">No posts to show</div>
+      <div style="margin-top:10px;font-family:var(--mono);font-size:13px;color:var(--muted)">@miaamelia • 1,000,000 followers • 0 posts</div>
+    </div>
+
+    <div class="disclaimer" role="note">
+      This is a custom landing page (not an Instagram page). It is a standalone webpage meant to look like a blank profile.
+    </div>
+
+    <div class="footer">© miaamelia</div>
+  </main>
+</body>
+</html>
